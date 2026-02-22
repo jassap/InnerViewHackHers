@@ -1,0 +1,19 @@
+# API Keys and Secrets
+.env
+
+# Python Virtual Environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Project-Specific Media Files
+*.wav
+*.m4a
+*.mp3
+
+# Generated Text Files
+current_question.txt
+improved_answer.txt
+
+# OS-specific files
+.DS_Store
